@@ -1,1 +1,3 @@
 # marketmind
+
+Author: Aliev Amir
